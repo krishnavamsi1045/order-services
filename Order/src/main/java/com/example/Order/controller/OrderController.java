@@ -19,6 +19,7 @@ public class OrderController {
 
     @GetMapping("/ping")
     public ResponseEntity<String> ping(){
+        System.out.println("ping pong controller");
         return ResponseEntity.status(HttpStatus.OK).body("pong");
     }
 
