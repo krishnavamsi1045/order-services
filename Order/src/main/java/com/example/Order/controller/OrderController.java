@@ -16,6 +16,12 @@ public class OrderController {
 
     private final List<Order> orders = new ArrayList<>();
 
+
+    @GetMapping("/ping")
+    public ResponseEntity<String> ping(){
+        return ResponseEntity.status(HttpStatus.OK).body("pong");
+    }
+
     // Place order
     @PostMapping
     public ResponseEntity<Order> placeOrder(@RequestBody Order order) {
